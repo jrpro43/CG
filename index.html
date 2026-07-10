@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زما AI - د ښوونکي سره</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧠 زما AI - د ښوونکي سره</h1>
+        
+        <!-- د API کیلي برخه -->
+        <div class="api-section">
+            <label for="apiKey">د OpenAI API کیلي:</label>
+            <input type="password" id="apiKey" placeholder="sk-...">
+            <button id="saveApiKey">💾 خوندي کړه</button>
+        </div>
+        
+        <!-- د ښوونې برخه -->
+        <div class="teaching-section">
+            <h2>📚 ښوونکي ته موضوع ورکړه</h2>
+            <div class="input-group">
+                <input type="text" id="topicInput" placeholder="د مثال: پیشوګانې، سپوږمۍ، غر...">
+                <button id="learnBtn">🎓 زده کړه پیل کړه</button>
+            </div>
+            <button id="learnMultipleBtn">📋 له لېسته زده کړه</button>
+            <textarea id="topicList" placeholder="هره موضوع په یوه کرښه ولیکئ...&#10;پیشوګانې&#10;سپوږمۍ&#10;غر&#10;سمندر"></textarea>
+        </div>
+        
+        <!-- د خبرو ننداره -->
+        <div class="conversation-section">
+            <h2>💬 د AI خبرې</h2>
+            <div id="conversation" class="conversation-box">
+                <!-- دلته خبرې ښکاري -->
+            </div>
+        </div>
+        
+        <!-- د memory.js برخه -->
+        <div class="memory-section">
+            <h2>🧠 زما د AI حافظه (memory.js)</h2>
+            <button id="viewMemory">👁️ حافظه وګوره</button>
+            <button id="exportMemory">📥 memory.js ډاونلوډ کړه</button>
+            <button id="clearMemory">🗑️ حافظه پاکه کړه</button>
+            <pre id="memoryDisplay" style="display: none;"></pre>
+        </div>
+        
+        <!-- د پوښتنې برخه (افلاین) -->
+        <div class="query-section">
+            <h2>❓ له خپل AI څخه پوښتنه وکړه</h2>
+            <div class="input-group">
+                <input type="text" id="queryInput" placeholder="د پیشو په اړه څه پوهېږې؟">
+                <button id="queryBtn">🔍 پوښتنه</button>
+            </div>
+            <div id="queryResult" class="result-box"></div>
+        </div>
+    </div>
+
+    <script src="memory.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
